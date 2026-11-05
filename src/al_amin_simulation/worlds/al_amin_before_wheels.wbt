@@ -1,0 +1,55 @@
+#VRML_SIM R2025a utf8
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.26898461263701606 -0.42647009750148235 -0.8635800681474709 2.0413589790862092
+  position 0.9728052511118941 1.8845077426455696 -2.0050100005650155
+}
+Background {
+  skyColor [
+    0.8 0.9 1
+  ]
+}
+DirectionalLight {
+  direction -1 -1 -1
+}
+Solid {
+  translation 0 -0.05 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.7 0.7
+        roughness 1
+      }
+      geometry Box {
+        size 10 0.1 10
+      }
+    }
+  ]
+  name "Ground"
+  boundingObject Box {
+    size 10 0.1 10
+  }
+}
+Robot {
+  translation 0 0.2 0
+  rotation 0 1 0 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0.5 0.5
+        roughness 0.7
+        metalness 0
+      }
+      geometry Box {
+        size 0.65 0.15 0.85
+      }
+    }
+  ]
+  name "Al-Amin Mobility Chair"
+  boundingObject Box {
+    size 0.65 0.15 0.85
+  }
+  controller "<none>"
+}

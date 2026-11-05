@@ -1,0 +1,275 @@
+#VRML_SIM R2025a utf8
+WorldInfo { basicTimeStep 32 coordinateSystem "NUE" }
+Viewpoint {
+  orientation 1 0 0 0.9
+  position 0 5.5 10
+}
+Background { skyColor [0.77 0.86 0.97] }
+DirectionalLight { direction -0.5 -1 -0.6 intensity 1.5 }
+Solid {
+  translation 0 -0.05 -7
+  name "Ground"
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.67 0.68 0.65 roughness 1 }
+      geometry Box { size 12 0.1 32 }
+    }
+  ]
+  boundingObject Box { size 12 0.1 32 }
+}
+
+
+DEF PERSON_00 Solid {
+ translation -2.0 0 0.0
+ name "Pedestrian PERSON_00"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.35 0.65 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_01 Solid {
+ translation 1.9 0 -0.8
+ name "Pedestrian PERSON_01"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.65 0.35 0.25 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_02 Solid {
+ translation -1.6 0 -2.2
+ name "Pedestrian PERSON_02"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.28 0.54 0.42 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_03 Solid {
+ translation 1.65 0 -3.4
+ name "Pedestrian PERSON_03"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.58 0.40 0.64 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_04 Solid {
+ translation -2.1 0 -4.8
+ name "Pedestrian PERSON_04"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.35 0.65 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_05 Solid {
+ translation 2.0 0 -6.2
+ name "Pedestrian PERSON_05"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.65 0.35 0.25 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_06 Solid {
+ translation -1.7 0 -8.0
+ name "Pedestrian PERSON_06"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.28 0.54 0.42 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_07 Solid {
+ translation 1.9 0 -9.0
+ name "Pedestrian PERSON_07"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.58 0.40 0.64 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_08 Solid {
+ translation -2 0 -11.4
+ name "Pedestrian PERSON_08"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.25 0.35 0.65 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_09 Solid {
+ translation 1.9 0 -12.3
+ name "Pedestrian PERSON_09"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.65 0.35 0.25 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_10 Solid {
+ translation -1.65 0 -14.0
+ name "Pedestrian PERSON_10"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.28 0.54 0.42 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF PERSON_11 Solid {
+ translation 1.6 0 -15.3
+ name "Pedestrian PERSON_11"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.58 0.40 0.64 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF MOVING_PERSON_A Solid {
+ translation -1.5 0 -5.5
+ name "Pedestrian MOVING_PERSON_A"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.8 0.45 0.16 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+DEF MOVING_PERSON_B Solid {
+ translation 1.5 0 -10
+ name "Pedestrian MOVING_PERSON_B"
+ children [
+  Transform { translation 0 1.02 0 children [ Shape { appearance PBRAppearance { baseColor 0.15 0.55 0.65 roughness 0.9 } geometry Cylinder { radius 0.21 height 0.66 } } ] }
+  Transform { translation 0 1.52 0 children [ Shape { appearance PBRAppearance { baseColor 0.68 0.48 0.33 roughness 0.95 } geometry Sphere { radius 0.17 } } ] }
+  Transform { translation -0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+  Transform { translation 0.105 0.43 0 children [ Shape { appearance PBRAppearance { baseColor 0.17 0.20 0.25 } geometry Cylinder { radius 0.075 height 0.72 } } ] }
+ ]
+ boundingObject Transform { translation 0 0.82 0 children [ Cylinder { radius 0.23 height 1.64 } ] }
+}
+
+Solid { translation 0 0.28 -3.2 name "Obstacle 1" children [ Shape { appearance PBRAppearance { baseColor 0.84 0.35 0.18 roughness 0.8 } geometry Box { size 0.55 0.56 0.55 } } ] boundingObject Box { size 0.55 0.56 0.55 } }
+
+Solid { translation 0.65 0.28 -7.4 name "Obstacle 2" children [ Shape { appearance PBRAppearance { baseColor 0.84 0.35 0.18 roughness 0.8 } geometry Box { size 0.55 0.56 0.55 } } ] boundingObject Box { size 0.55 0.56 0.55 } }
+
+Solid { translation -0.65 0.28 -12.2 name "Obstacle 3" children [ Shape { appearance PBRAppearance { baseColor 0.84 0.35 0.18 roughness 0.8 } geometry Box { size 0.55 0.56 0.55 } } ] boundingObject Box { size 0.55 0.56 0.55 } }
+
+DEF AL_AMIN_CHAIR Robot {
+ translation 0 0.26 2.5
+ name "Al-Amin Mobility Chair - Autonomous Crowd Demo"
+ controller "al_amin_autonomy"
+ supervisor TRUE
+ children [
+  Shape { appearance PBRAppearance { baseColor 0.02 0.52 0.50 roughness 0.65 } geometry Box { size 0.66 0.16 0.82 } }
+  Transform { translation 0 0.19 0.02 children [ Shape { appearance PBRAppearance { baseColor 0.05 0.29 0.40 } geometry Box { size 0.61 0.11 0.48 } } ] }
+  Transform { translation 0 0.52 0.29 children [ Shape { appearance PBRAppearance { baseColor 0.05 0.29 0.40 } geometry Box { size 0.62 0.65 0.09 } } ] }
+  Transform { translation -0.30 0.36 0 children [ Shape { appearance PBRAppearance { baseColor 0.1 0.1 0.13 } geometry Box { size 0.07 0.07 0.48 } } ] }
+  Transform { translation 0.30 0.36 0 children [ Shape { appearance PBRAppearance { baseColor 0.1 0.1 0.13 } geometry Box { size 0.07 0.07 0.48 } } ] }
+  # Stylized seated passenger (visual model only)
+  Transform { translation 0 0.57 0.09 children [ Shape { appearance PBRAppearance { baseColor 0.19 0.38 0.70 } geometry Cylinder { radius 0.19 height 0.43 } } ] }
+  Transform { translation 0 0.91 0.09 children [ Shape { appearance PBRAppearance { baseColor 0.67 0.48 0.34 } geometry Sphere { radius 0.15 } } ] }
+  Transform { translation -0.12 0.29 -0.20 children [ Shape { appearance PBRAppearance { baseColor 0.22 0.25 0.32 } geometry Box { size 0.14 0.12 0.44 } } ] }
+  Transform { translation 0.12 0.29 -0.20 children [ Shape { appearance PBRAppearance { baseColor 0.22 0.25 0.32 } geometry Box { size 0.14 0.12 0.44 } } ] }
+  # Non-driven support casters (visual only; not physically modeled as rolling casters)
+  Transform { translation -0.23 -0.19 -0.32 children [ Shape { appearance PBRAppearance { baseColor 0.08 0.08 0.08 } geometry Sphere { radius 0.07 } } ] }
+  Transform { translation 0.23 -0.19 -0.32 children [ Shape { appearance PBRAppearance { baseColor 0.08 0.08 0.08 } geometry Sphere { radius 0.07 } } ] }
+  Lidar {
+    translation 0 0.65 -0.45
+    name "front_lidar"
+    horizontalResolution 181
+    numberOfLayers 1
+    fieldOfView 3.14159
+    minRange 0.08
+    maxRange 6
+  }
+
+
+  HingeJoint {
+  jointParameters HingeJointParameters { axis 1 0 0 anchor -0.405 -0.10 0 }
+  device [
+   RotationalMotor { name "left_motor" maxVelocity 8 maxTorque 22 }
+   PositionSensor { name "left_encoder" }
+  ]
+  endPoint Solid {
+   translation -0.405 -0.10 0
+   name "left_wheel"
+   children [
+    Shape { appearance PBRAppearance { baseColor 0.08 0.08 0.09 roughness 1 } geometry Cylinder { radius 0.16 height 0.07 } }
+   ]
+   rotation 0 0 1 -1.5707963
+   boundingObject Transform {
+    rotation 0 0 1 -1.5707963
+    children [
+      Cylinder { radius 0.16 height 0.07 }
+    ]
+   }
+   physics Physics { density -1 mass 2 }
+  }
+ }
+
+  HingeJoint {
+  jointParameters HingeJointParameters { axis 1 0 0 anchor 0.405 -0.10 0 }
+  device [
+   RotationalMotor { name "right_motor" maxVelocity 8 maxTorque 22 }
+   PositionSensor { name "right_encoder" }
+  ]
+  endPoint Solid {
+   translation 0.405 -0.10 0
+   name "right_wheel"
+   children [
+    Shape { appearance PBRAppearance { baseColor 0.08 0.08 0.09 roughness 1 } geometry Cylinder { radius 0.16 height 0.07 } }
+   ]
+   rotation 0 0 1 -1.5707963
+   boundingObject Transform {
+    rotation 0 0 1 -1.5707963
+    children [
+      Cylinder { radius 0.16 height 0.07 }
+    ]
+   }
+   physics Physics { density -1 mass 2 }
+  }
+ }
+
+ ]
+ boundingObject Box { size 0.66 0.16 0.82 }
+ physics Physics { density -1 mass 55 }
+}
