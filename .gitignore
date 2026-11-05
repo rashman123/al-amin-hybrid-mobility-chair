@@ -16,3 +16,11 @@ __pycache__/
 .vscode/
 .idea/
 *~
+
+# Webots generated images
+**/worlds/.*.jpg
+
+# Simulation backup files
+**/worlds/*backup*.wbt
+**/worlds/*before_fix*.wbt
+**/worlds/*before_wheel_fix*.wbt
